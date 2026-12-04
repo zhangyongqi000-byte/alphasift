@@ -14,10 +14,10 @@ jobs:
           import json, urllib.request, os
           token = os.environ["TOKEN"]
           payload = {
-            "token": token,
-            "title": "✅ 通道测试",
-            "content": "PushPlus 消息发送测试成功",
-            "template": "txt"
+              "token": token,
+              "title": "✅ 通道测试",
+              "content": "PushPlus 消息发送测试成功",
+              "template": "txt"
           }
           req = urllib.request.Request(
               "https://www.pushplus.plus/send",
