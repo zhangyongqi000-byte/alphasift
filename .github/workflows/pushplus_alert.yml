@@ -1,4 +1,3 @@
-name: PushPlus Test Alert
 on:
   workflow_dispatch:
 
